@@ -3,38 +3,128 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ambiences.ca</title>
-  <meta name="description" content="Creating luxury ambiences through premium car rentals and modern condos in Montréal." />
-  <style>
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif;
-      background: #ffffff;
-      color: #111;
-    }
-    .container {
-      max-width: 960px;
-      margin: 0 auto;
-      padding: 120px 24px;
-    }
-    h1 {
-      font-size: 48px;
-      font-weight: 500;
-      margin-bottom: 16px;
-    }
-    p {
-      font-size: 18px;
-      max-width: 640px;
-      line-height: 1.6;
-    }
-  </style>
+  <title>Ambiences — Elevated Rental Experiences</title>
+
+  <!-- Google Fonts (Agency-style) -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Roboto+Slab:wght@300;400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="container">
-    <h1>ambiences</h1>
-    <p>
-      Premium cars and modern condos for refined stays and seamless journeys in Montréal.
+
+<!-- NAV -->
+<nav class="navbar">
+  <div class="logo">Ambiences</div>
+
+  <ul>
+    <li><a href="#services" data-en="Services" data-fr="Services">Services</a></li>
+    <li><a href="#portfolio" data-en="Vehicle" data-fr="Véhicule">Vehicle</a></li>
+    <li><a href="#about" data-en="About" data-fr="À propos">About</a></li>
+    <li>
+      <a class="cta" href="https://turo.com/your-turo-link" target="_blank"
+         data-en="Book on Turo" data-fr="Réserver sur Turo">
+        Book on Turo
+      </a>
+    </li>
+  </ul>
+
+  <button id="langToggle">FR</button>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-content fade-in">
+    <h1 data-en="Effortless Rentals" data-fr="Locations sans effort">
+      Effortless Rentals
+    </h1>
+
+    <p class="subtitle"
+       data-en="Thoughtfully designed experiences for modern travel."
+       data-fr="Des expériences soigneusement conçues pour les voyageurs modernes.">
+      Thoughtfully designed experiences for modern travel.
     </p>
+
+    <a href="https://turo.com/your-turo-link" target="_blank" class="btn">
+      Book Your Vehicle
+    </a>
   </div>
+</header>
+
+<!-- SERVICES -->
+<section id="services" class="section">
+  <h2 data-en="Our Services" data-fr="Nos services">Our Services</h2>
+
+  <div class="services-grid">
+    <div class="service-card fade-in">
+      <h3 data-en="Car Rentals" data-fr="Location de voitures">Car Rentals</h3>
+      <p data-en="Clean, modern vehicles available via Turo."
+         data-fr="Véhicules propres et modernes disponibles sur Turo.">
+        Clean, modern vehicles available via Turo.
+      </p>
+    </div>
+
+    <div class="service-card fade-in">
+      <h3 data-en="Short-Term Stays" data-fr="Séjours courte durée">Short-Term Stays</h3>
+      <p data-en="Curated spaces for comfort and calm."
+         data-fr="Espaces soigneusement conçus pour le confort et la tranquillité.">
+        Curated spaces for comfort and calm.
+      </p>
+      <span class="muted">Coming soon</span>
+    </div>
+
+    <div class="service-card fade-in">
+      <h3 data-en="Host Support" data-fr="Support aux hôtes">Host Support</h3>
+      <p data-en="Operational support for quality-focused hosts."
+         data-fr="Support opérationnel pour les hôtes soucieux du détail.">
+        Operational support for quality-focused hosts.
+      </p>
+      <span class="muted">Coming soon</span>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO / VEHICLE -->
+<section id="portfolio" class="section light">
+  <h2 data-en="Featured Vehicle" data-fr="Véhicule en vedette">
+    Featured Vehicle
+  </h2>
+
+  <p data-en="2022 Volkswagen Tiguan — spacious, comfortable, and versatile."
+     data-fr="Volkswagen Tiguan 2022 — spacieux, confortable et polyvalent.">
+    2022 Volkswagen Tiguan — spacious, comfortable, and versatile.
+  </p>
+
+  <div class="gallery">
+    <img src="images/tiguan-1.jpg" alt="VW Tiguan exterior">
+    <img src="images/tiguan-2.jpg" alt="VW Tiguan interior">
+    <img src="images/tiguan-3.jpg" alt="VW Tiguan rear">
+  </div>
+
+  <a href="https://turo.com/your-turo-link" target="_blank" class="btn dark">
+    View on Turo
+  </a>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <h2 data-en="About Ambiences" data-fr="À propos d’Ambiences">About Ambiences</h2>
+
+  <p class="about-text"
+     data-en="Ambiences creates seamless rental experiences designed around calm, clarity, and attention to detail."
+     data-fr="Ambiences crée des expériences de location fluides, axées sur le calme, la clarté et l’attention aux détails.">
+    Ambiences creates seamless rental experiences designed around calm, clarity, and attention to detail.
+  </p>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <p>© 2025 Ambiences</p>
+  <p>
+    <a href="mailto:hello@ambiences.ca">hello@ambiences.ca</a> ·
+    <a href="https://instagram.com/your-handle" target="_blank">Instagram</a>
+  </p>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
