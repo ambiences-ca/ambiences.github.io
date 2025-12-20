@@ -23,3 +23,11 @@ toggleBtn.addEventListener("click", () => {
     el.textContent = el.dataset[currentLang];
   });
 });
+
+// Mobile menu toggle
+const menuToggle = document.querySelector(".menu-toggle");
+const navUl = document.querySelector(".navbar ul");
+
+menuToggle.addEventListener("click", () => {
+  navUl.classList.toggle("show");
+});

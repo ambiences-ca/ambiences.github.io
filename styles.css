@@ -18,15 +18,27 @@ h1, h2, h3 {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 15px 40px;
+  padding: 15px 20px 15px 40px;
   border-bottom: 1px solid #eee;
   z-index: 10;
+  overflow: hidden;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-shrink: 1;
+  min-width: 0;
 }
 
 .navbar ul {
   list-style: none;
   display: flex;
   gap: 25px;
+  flex-wrap: wrap;
+  flex-shrink: 1;
+  min-width: 0;
 }
 
 .navbar a {
@@ -42,17 +54,26 @@ h1, h2, h3 {
 }
 
 #langToggle {
-  margin-left: 20px;
   border: none;
   background: none;
-  font-weight: 700;
+  font-weight: 600;
+  cursor: pointer;
+  color: #212529;
+  font-family: "Montserrat", sans-serif;
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
   cursor: pointer;
 }
 
 .hero {
   height: 100vh;
   background: linear-gradient(rgba(0,0,0,.4), rgba(0,0,0,.4)),
-              url("https://images.unsplash.com/photo-1503376780353-7e6692767b70") center/cover;
+              url("images/bg-1.jpg") center/cover;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -147,4 +168,126 @@ h1, h2, h3 {
 .muted {
   opacity: 0.6;
   font-size: 0.9rem;
+}
+
+/* Additional responsive adjustments */
+@media (max-width: 1000px) {
+  .navbar ul {
+    gap: 15px;
+  }
+
+  .navbar .cta {
+    padding: 6px 12px;
+    font-size: 0.9rem;
+  }
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 10px 20px 10px 20px;
+  }
+
+  .navbar ul {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #fff;
+    flex-direction: column;
+    gap: 0;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+    z-index: 9;
+  }
+
+  .navbar ul.show {
+    display: flex;
+  }
+
+  .navbar ul li {
+    text-align: center;
+    padding: 10px 0;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .navbar a {
+    font-size: 0.9rem;
+  }
+
+  .navbar .cta {
+    padding: 6px 12px;
+    font-size: 0.8rem;
+  }
+
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .subtitle {
+    font-size: 1rem;
+  }
+
+  .section {
+    padding: 50px 20px;
+  }
+
+  .services-grid {
+    gap: 20px;
+  }
+
+  .service-card {
+    padding: 20px;
+  }
+
+  .gallery {
+    gap: 15px;
+    margin: 20px auto;
+  }
+
+  .btn {
+    padding: 12px 24px;
+    font-size: 0.9rem;
+  }
+
+  .footer {
+    padding: 20px;
+  }
+
+  .footer p {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar {
+    padding: 8px 0 8px 15px;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .section {
+    padding: 40px 15px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .gallery {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .navbar .cta {
+    padding: 4px 8px;
+    font-size: 0.7rem;
+  }
 }
