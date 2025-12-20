@@ -26,8 +26,8 @@ toggleBtn.addEventListener("click", () => {
 
 // Mobile menu toggle
 const menuToggle = document.querySelector(".menu-toggle");
-const navUl = document.querySelector(".navbar ul");
+const navLinks = document.querySelector(".nav-links");
 
 menuToggle.addEventListener("click", () => {
-  navUl.classList.toggle("show");
+  navLinks.classList.toggle("show");
 });
