@@ -91,10 +91,11 @@ h1, h2, h3 {
 }
 
 .navbar .cta {
-  background: linear-gradient(135deg, #8403fc, #6a02c7);
+  background: linear-gradient(135deg, rgba(132, 3, 252, 0.178), rgba(107, 2, 199, 0.199));
   padding: 10px 20px;
   border-radius: 25px;
-  box-shadow: 0 4px 15px rgba(132, 3, 252, 0.3);
+  border: 2px solid #8403fc;
+  box-shadow: 0 4px 15px rgba(132, 3, 252, 0.171);
   transition: all 0.3s ease;
   font-weight: 700;
   text-transform: uppercase;
@@ -102,7 +103,7 @@ h1, h2, h3 {
 }
 
 .navbar .cta:hover {
-  background: linear-gradient(135deg, #6a02c7, #5200a3);
+  background: linear-gradient(135deg, rgba(132, 3, 252, 0.253), rgba(107, 2, 199, 0.253));
   box-shadow: 0 6px 20px rgba(132, 3, 252, 0.4);
   transform: translateY(-2px);
 }
@@ -143,7 +144,7 @@ h1, h2, h3 {
 
 .hero {
   height: 100vh;
-  background: linear-gradient(rgba(0,0,0,.4), rgba(0,0,0,.4)),
+  background: linear-gradient(rgba(0, 0, 0, 0.514), rgba(0,0,0,.4)),
               url("images/bg-1.jpg") center/cover;
   display: flex;
   justify-content: center;
@@ -276,7 +277,7 @@ h1, h2, h3 {
   margin-top: 30px;
   padding: 14px 30px;
   border-radius: 30px;
-  background: #8403fc;
+  background: #7802e7a9;
   color: white;
   text-decoration: none;
   font-weight: 700;
