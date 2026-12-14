@@ -2,7 +2,10 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#ffffff" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="format-detection" content="telephone=no" />
   <title>ambiences.ca — Elevated Rental Experiences</title>
   <meta name="description" content="Car rentals through Turo and modern mid- to long-term condo rentals in Montreal. Ambiences offers flexible, premium rental experiences." />
 
@@ -18,7 +21,7 @@
 <nav class="navbar">
   <div class="logo">ambiences.ca</div>
 
-  <nav class="nav-links">
+  <nav class="nav-links" id="primary-navigation" aria-label="Primary navigation">
     <ul>
       <li><a href="#services" data-en="Services" data-fr="Services">Services</a></li>
       <li><a href="#portfolio" data-en="Vehicle" data-fr="Véhicule">Vehicle</a></li>
@@ -33,7 +36,7 @@
        data-en="Book on Turo" data-fr="Réserver sur Turo">
       Book on Turo
     </a>
-    <button class="menu-toggle">☰</button>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-controls="primary-navigation" aria-expanded="false"><span aria-hidden="true">☰</span></button>
     
   </div>
 </nav>
@@ -95,9 +98,9 @@
   </p>
 
   <div class="gallery">
-    <img src="images/tiguan-1.JPG" alt="VW Tiguan 1">
-    <img src="images/tiguan-2.JPG" alt="VW Tiguan 2">
-    <img src="images/tiguan-3.JPG" alt="VW Tiguan 3">
+    <img src="images/tiguan-1.JPG" alt="VW Tiguan 1" loading="lazy">
+    <img src="images/tiguan-2.JPG" alt="VW Tiguan 2" loading="lazy">
+    <img src="images/tiguan-3.JPG" alt="VW Tiguan 3" loading="lazy">
   </div>
 
   <a href="https://turo.com/ca/en/drivers/52073938" target="_blank" class="btn dark">
